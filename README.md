@@ -1,8 +1,9 @@
 # 📊 Telco Customer Churn Analysis (TCA)
 
 ## 🧠 Overview
-This project analyzes customer churn data from a telecom company to uncover key factors influencing customer retention and service cancellations.  
-Using Python-based data analysis and visualization, the project identifies trends, patterns, and insights that can help reduce churn and improve customer satisfaction.
+This project analyzes customer churn data from a telecom company to uncover the key factors influencing customer retention and service cancellations.
+
+Using Python-based data analysis and visualization, it identifies trends, patterns and insights that can help reduce churn and improve customer satisfaction.
 
 ---
 
@@ -20,7 +21,7 @@ The dataset contains demographic, account, and service details of telecom custom
 - `PhoneService`, `InternetService`, `OnlineSecurity`, `TechSupport`, `StreamingTV`, etc.
 - Target variable: **Churn**
 
-Total records: **7,043 customers**
+**Total records:** 7,043 customers
 
 ---
 
@@ -33,7 +34,7 @@ Total records: **7,043 customers**
 ---
 
 ## 📊 Exploratory Data Analysis (EDA)
-### Key Insights:
+### Key Insights
 - Overall churn rate: **26.5%**
 - **Senior Citizens** have a **41% churn rate**, nearly double that of non-seniors.
 - Customers with **month-to-month contracts** show **churn > 43%**, compared to <10% for long-term contracts.
